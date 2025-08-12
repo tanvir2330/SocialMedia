@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/nav_graph">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.navbar.HomeFragment"
+        android:label="Home" />
+    <fragment
+        android:id="@+id/addFragment"
+        android:name="com.example.navbar.AddFragment"
+        android:label="Add" />
+    <fragment
+        android:id="@+id/staticsFragment"
+        android:name="com.example.navbar.StaticsFragment"
+        android:label="Static" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.navbar.ProfileFragment"
+        android:label="Profile" />
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.example.navbar.SettingFragment"
+        android:label="Setting" />
+
+</navigation>
